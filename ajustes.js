@@ -2,6 +2,6 @@
 const ARI = {
   version: "11",
   descarga: "https://github.com/gdealbag/ARI-descargas/releases/download/v11/ARI_11.exe",    // vacio = "Disponible muy pronto"
-  nube: "",                          // direccion del servidor (nube/servidor.js); vacio = el chat usa el correo
+  nube: "https://ari.ari-tgada.workers.dev",                          // direccion del servidor (nube/servidor.js); vacio = el chat usa el correo
   correo: "ari.tgada@gmail.com",
 };
