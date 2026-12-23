@@ -4,7 +4,7 @@
   const DUDAS = {
     "¿Qué necesito?": "Windows de 64 bits, una cámara web y buena luz. Procura que se vean tus hombros y tus brazos.",
     "Windows me avisa": "Es porque el programa no está firmado y Windows no lo conoce. Ábrelo solo si lo bajaste de esta página.",
-    "¿Se sube mi video?": "No. Todo se procesa en tu computadora. Tus grabaciones se quedan en la carpeta de A.R.I.",
+    "¿Se sube mi video?": "No. Todo se procesa en tu computadora. Tus grabaciones se quedan en la carpeta de A.R.I. Solo si aceptas en Ajustes > Compartir, se envían los puntos de tus brazos y manos, nunca la imagen.",
     "No detecta mi brazo": "Prueba con más luz de frente, aléjate hasta que se vean los dos hombros y repite la calibración.",
     "¿Ya hay brazo físico?": "Todavía no. Primero queremos que la detección sea estable; después vendrá el brazo con motores.",
   };
