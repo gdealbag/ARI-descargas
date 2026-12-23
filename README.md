@@ -2,6 +2,8 @@
 
 A.R.I. sigue tu brazo con una cámara web y lo reproduce en un brazo digital. Es un proyecto personal en desarrollo: el objetivo es un brazo robótico que imite al humano.
 
+**[Ver la página de A.R.I.](https://gdealbag.github.io/ARI-descargas/)**
+
 **[Descargar A.R.I. 11 para Windows](https://github.com/gdealbag/ARI-descargas/releases/download/v11/ARI_11.exe)** (unos 140 MB)
 
 ## Qué necesitas
